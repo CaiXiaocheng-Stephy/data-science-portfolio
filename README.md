@@ -1,16 +1,30 @@
 # Data Science Portfolio
 
-This repository contains my personal data science portfolio website for CISC7204.
+This repository contains the personal data science portfolio of **Cai
+Xiaocheng**, prepared for CISC7204 at the University of Macau.
 
-## Portfolio Contents
+The live site is built with GitHub Pages from the repository root:
 
-- Personal introduction
-- Technical skills
-- Featured data science project
-- Project visualization
-- Key findings and limitation
-- Future improvements
+<https://caixiaocheng-stephy.github.io/data-science-portfolio/>
 
-## Website
+## Contents
 
-http://git-cds.sicc.um.edu.mo/mc65137/data-science-portfolio.git
+- A semester project measuring how weather is associated with daily Citi Bike
+  starts in New York City during 2023.
+- Assignment 01: e-commerce sales and customer analytics.
+- Assignment 02: RFM segmentation and six-month repeat-purchase prediction.
+- A concise profile of methods, evidence boundaries, and technical skills.
+
+## Featured work
+
+- [Semester project repository](https://github.com/lizhi19930671951-code/cisc7204-Class_D-Team_02-Repository)
+- [Assignment 01 repository](https://github.com/CaiXiaocheng-Stephy/cisc7204-assignment-01)
+- [Assignment 02 repository](https://github.com/CaiXiaocheng-Stephy/cisc7204-assignment-02)
+- [Course portfolio repository on the CISC7204 Gitea service](https://git-cds.sicc.um.edu.mo/mc65137/data-science-portfolio)
+
+## Publishing
+
+GitHub Pages serves the static entry file [`index.md`](index.md) from the
+repository root. The deployment branch on GitHub is `main`. The original
+CISC7204 Gitea checkout uses `master`, so contributors should verify the active
+remote before pushing.
