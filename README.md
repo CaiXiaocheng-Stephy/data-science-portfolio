@@ -17,7 +17,7 @@ The live site is built with GitHub Pages from the repository root:
 
 ## Featured work
 
-- [Semester project repository](https://github.com/lizhi19930671951-code/cisc7204-Class_D-Team_02-Repository)
+- [Semester project repository](https://github.com/CaiXiaocheng-Stephy/cisc7204-semester-project)
 - [Assignment 01 portfolio folder](https://github.com/CaiXiaocheng-Stephy/data-science-portfolio/tree/main/notebooks/Assignment01)
 - [Assignment 02 portfolio folder](https://github.com/CaiXiaocheng-Stephy/data-science-portfolio/tree/main/notebooks/Assignment02)
 - [Course portfolio repository on the CISC7204 Gitea service](https://git-cds.sicc.um.edu.mo/mc65137/data-science-portfolio)
