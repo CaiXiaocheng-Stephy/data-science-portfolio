@@ -241,7 +241,7 @@ description: Applied data science projects in mobility analytics, customer segme
             <div class="link-row">
               <a
                 class="button button-secondary"
-                href="https://github.com/CaiXiaocheng-Stephy/cisc7204-assignment-01"
+                href="https://github.com/CaiXiaocheng-Stephy/data-science-portfolio/tree/main/notebooks/Assignment01"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -249,7 +249,7 @@ description: Applied data science projects in mobility analytics, customer segme
               </a>
               <a
                 class="text-link"
-                href="https://github.com/CaiXiaocheng-Stephy/cisc7204-assignment-01/blob/main/assignment-01-ecommerce-analysis.ipynb"
+                href="https://github.com/CaiXiaocheng-Stephy/data-science-portfolio/blob/main/notebooks/Assignment01/assignment-01-ecommerce-analysis.ipynb"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -294,7 +294,7 @@ description: Applied data science projects in mobility analytics, customer segme
             <div class="link-row">
               <a
                 class="button button-secondary"
-                href="https://github.com/CaiXiaocheng-Stephy/cisc7204-assignment-02"
+                href="https://github.com/CaiXiaocheng-Stephy/data-science-portfolio/tree/main/notebooks/Assignment02"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -302,7 +302,7 @@ description: Applied data science projects in mobility analytics, customer segme
               </a>
               <a
                 class="text-link"
-                href="https://github.com/CaiXiaocheng-Stephy/cisc7204-assignment-02/blob/main/assignment-02-customer-segmentation.ipynb"
+                href="https://github.com/CaiXiaocheng-Stephy/data-science-portfolio/blob/main/notebooks/Assignment02/assignment-02-customer-segmentation.ipynb"
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -394,7 +394,7 @@ description: Applied data science projects in mobility analytics, customer segme
             <strong>Weather and Citi Bike starts</strong>
           </a>
           <a
-            href="https://github.com/CaiXiaocheng-Stephy/cisc7204-assignment-01"
+            href="https://github.com/CaiXiaocheng-Stephy/data-science-portfolio/tree/main/notebooks/Assignment01"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -402,7 +402,7 @@ description: Applied data science projects in mobility analytics, customer segme
             <strong>E-commerce sales analytics</strong>
           </a>
           <a
-            href="https://github.com/CaiXiaocheng-Stephy/cisc7204-assignment-02"
+            href="https://github.com/CaiXiaocheng-Stephy/data-science-portfolio/tree/main/notebooks/Assignment02"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -421,6 +421,7 @@ description: Applied data science projects in mobility analytics, customer segme
         </div>
         <div class="footer-links">
           <a href="https://github.com/CaiXiaocheng-Stephy">GitHub</a>
+          <a href="https://github.com/CaiXiaocheng-Stephy/data-science-portfolio/blob/main/AI_USE_DECLARATION.md">AI use</a>
           <a href="https://git-cds.sicc.um.edu.mo/mc65137/data-science-portfolio">Course Gitea</a>
           <a href="#top">Back to top</a>
         </div>
