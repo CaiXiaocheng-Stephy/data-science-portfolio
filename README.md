@@ -25,7 +25,7 @@ The live site is built with GitHub Pages from the repository root:
 
 ## Publishing
 
-GitHub Pages serves the static entry file [`index.md`](index.md) from the
+GitHub Pages serves the static entry file [`index.html`](index.html) from the
 repository root. The deployment branch on GitHub is `main`. The original
 CISC7204 Gitea checkout uses `master`, so contributors should verify the active
 remote before pushing.
